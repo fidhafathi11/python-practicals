@@ -1,11 +1,17 @@
-class Student:
+class grandparent():
+    def feature_grandparent(self):
+        print("grand parent features...")
 
-    def __init__(self, name):
-        self.name = name
+class parent(grandparent):
+    def fetures_parent(self):
+        print("parent features...")
 
-    def display(self):
-        print("My name is", self.name)
+class child(parent):
+    def feature_child(self)
+        print("child feature...")
 
-obj = Student("Fathima")
 
-obj.display()
+c=child()
+c.feature_grandparent()
+c.feature_parent()
+c.feature_child()
