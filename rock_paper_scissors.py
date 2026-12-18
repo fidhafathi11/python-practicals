@@ -5,7 +5,7 @@ def get_computer_choice():
     return random.choice(choices)
 
 def get_player_choice():
-    player=(input("enter rock,paper or scissors:")).lower()
+    player=(input("enter rock,paper or scissors:"))
     return player
 
 def check_winner(player,computer):
@@ -35,6 +35,5 @@ def play_game():
 def main():
     print("welcome to the rock paper scissors game")
     play_game()
-    
     
 main()
